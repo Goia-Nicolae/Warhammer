@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>
+        ¯\_(ツ)_/¯
+    </title>
+
+    <link rel="stylesheet"
+          href="style.css">
+
+</head>
+<body>
+
+    <!-- TOP BAR -->
+
+    <header id="topbar">
+
+        <h1>
+            Necrons vs Space Marines
+        </h1>
+
+        <div class="top-info">
+
+            <div>
+                Turn:
+                <span id="turn">
+                    1
+                </span>
+            </div>
+
+            <div>
+                Phase:
+                <span id="phase">
+                    Movement
+                </span>
+            </div>
+
+            <div>
+                Active:
+                <span id="activeFaction">
+                    Marines
+                </span>
+            </div>
+
+        </div>
+
+    </header>
+
+    <!-- MAIN LAYOUT -->
+
+    <div id="container">
+
+        <!-- SIDEBAR -->
+
+        <aside id="sidebar">
+
+            <h2>
+                Game Mode
+            </h2>
+
+            <select id="gameMode">
+
+                <option value="pvp">
+                    Player vs Player
+                </option>
+
+                <option value="pvai">
+                    Player vs AI
+                </option>
+
+                <option value="aivp">
+                    AI vs Player
+                </option>
+
+                <option value="aivai">
+                    AI vs AI
+                </option>
+
+            </select>
+
+            <h2>
+                Marine AI
+            </h2>
+
+            <select id="marineDifficulty">
+
+                <option value="easy">
+                    Easy
+                </option>
+
+                <option value="medium">
+                    Medium
+                </option>
+
+                <option value="hard">
+                    Hard
+                </option>
+
+            </select>
+
+            <h2>
+                Necron AI
+            </h2>
+
+            <select id="necronDifficulty">
+
+                <option value="easy">
+                    Easy
+                </option>
+
+                <option value="medium">
+                    Medium
+                </option>
+
+                <option value="hard">
+                    Hard
+                </option>
+
+            </select>
+
+            <hr>
+
+            <!-- ARMY STATUS -->
+
+            <h2>
+                Army Status
+            </h2>
+
+            <div class="army-box">
+
+                <h3>
+                    Marines
+                </h3>
+
+                HP:
+                <span id="marineTotalHp">
+                    0
+                </span>
+
+                <br>
+
+                Units:
+                <span id="marineUnitsAlive">
+                    0
+                </span>
+
+            </div>
+
+            <div class="army-box">
+
+                <h3>
+                    Necrons
+                </h3>
+
+                HP:
+                <span id="necronTotalHp">
+                    0
+                </span>
+
+                <br>
+
+                Units:
+                <span id="necronUnitsAlive">
+                    0
+                </span>
+
+            </div>
+
+            <hr>
+
+            <!-- UNIT INFO -->
+
+            <h2>
+                Selected Unit
+            </h2>
+
+            <div id="unitInfo">
+
+                <div>
+                    Name:
+                    <span id="unitName">-</span>
+                </div>
+
+                <div>
+                    Faction:
+                    <span id="unitFaction">-</span>
+                </div>
+
+                <div>
+                    Count:
+                    <span id="unitCount">-</span>
+                </div>
+
+                <div>
+                    HP:
+                    <span id="unitHP">-</span>
+                </div>
+
+                <div>
+                    Move:
+                    <span id="unitMove">-</span>
+                </div>
+
+                <div>
+                    Evasion:
+                    <span id="unitEvasion">-</span>
+                </div>
+
+                <div>
+                    Toughness:
+                    <span id="unitToughness">-</span>
+                </div>
+
+                <div>
+                    Weapon:
+                    <span id="unitWeapon">-</span>
+                </div>
+
+            </div>
+
+            <hr>
+
+            <!-- BUTTONS -->
+
+            <button id="nextPhaseBtn">
+                Next Phase
+            </button>
+
+            <button id="endBattleBtn">
+                End on turn 4+
+            </button>
+
+            <hr>
+
+            <!-- COMBAT LOG -->
+
+            <h2>
+                Combat Log
+            </h2>
+
+            <div id="log"></div>
+
+        </aside>
+
+        <!-- BATTLEFIELD -->
+
+        <main id="battlefield">
+
+            <div id="grid"></div>
+
+        </main>
+
+    </div>
+
+
+    <script src="Js/game.js"></script>
+
+    <script src="Js/units.js"></script>
+
+    <script src="Js/board.js"></script>
+
+    <script src="Js/movement.js"></script>
+
+    <script src="Js/combat.js"></script>
+    
+    <script src="Js/ai.js"></script>
+
+    <script src="Js/marineAI.js"></script>
+
+    <script src="Js/necronAI.js"></script>
+
+    <script src="Js/ui.js"></script>
+
+    <script src="Js/main.js"></script>
+
+</body>
+</html>
